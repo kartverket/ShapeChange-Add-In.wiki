@@ -1,5 +1,5 @@
 This page contains instructions on how to use the ShapeChange Add-In for Enterprise Architect.
-For installation instructions, please see LINK_TO_INSTALLATION_INSTRUCTIONS_HERE.
+For installation instructions, please see the [Installation](https://github.com/kartverket/ShapeChange-Add-In/wiki/Installation) page.
 
 # Generate an XSD
 1. Open an Enterprise Architect project and select a package with the "ApplicationSchema" stereotype:  
