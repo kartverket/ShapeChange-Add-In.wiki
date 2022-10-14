@@ -16,29 +16,28 @@ For installation instructions, please see the [Installation](https://github.com/
 
 
 # Targets
-## Make GML Schema (xsd)
-Check this box to enable generation of an xsd for the selected ApplicationSchema. ([https://shapechange.net/targets/xsd/](https://shapechange.net/targets/xsd/))
+![image](https://user-images.githubusercontent.com/53507304/195777116-24d2911c-9597-45d8-9e8b-1cb3b1288d50.png)  
 
-## Generate documentation (FeatureCatalogue)
-Enables the Feature Catalogue target output ([https://shapechange.net/targets/feature-catalogue/](https://shapechange.net/targets/feature-catalogue/))
+**Make GML Schema (xsd):** Check this box to enable generation of an xsd for the selected ApplicationSchema. ([https://shapechange.net/targets/xsd/](https://shapechange.net/targets/xsd/))  
 
-## Make external codelists
-Enables the GML Codelist Dictionary functionality ([https://shapechange.net/targets/dictionaries/gml-codelist-dictionary/](https://shapechange.net/targets/dictionaries/gml-codelist-dictionary/))
+**Generate documentation (FeatureCatalogue):** Enables the Feature Catalogue target output ([https://shapechange.net/targets/feature-catalogue/](https://shapechange.net/targets/feature-catalogue/))  
+
+**Make external codelists:** Enables the GML Codelist Dictionary functionality ([https://shapechange.net/targets/dictionaries/gml-codelist-dictionary/](https://shapechange.net/targets/dictionaries/gml-codelist-dictionary/))  
 
 
 # Tabs
 ## Project Properties
 Displays an overview of the project properties.  
+![image](https://user-images.githubusercontent.com/53507304/195777481-ab44051d-c646-4e25-b242-f6e2e80cd3e0.png)  
 The only editable field, "Shapechange jar" allows the user to override the path to the ShapeChange.jar file. There are, however, no guarantees that a version of ShapeChange different from the one included in this repo will run correctly.
 
 ## Log
 Logging output from ShapeChange is displayed here.  
 ![image](https://user-images.githubusercontent.com/53507304/195614354-5d59000b-0d5b-4dd4-9718-dd44d6fe6ec9.png)
 
-
 ## FeatureCatalogue
-![image](https://user-images.githubusercontent.com/53507304/195613920-45971fb8-92eb-49b1-a249-b38f81fce359.png)  
 If [Generate documentation (FeatureCatalogue)](https://github.com/kartverket/ShapeChange-Add-In/wiki/_new#generate-documentation-featurecatalogue) is selected, this section can be used to configure the produced documentation.  
+![image](https://user-images.githubusercontent.com/53507304/195777895-19415c30-7d25-402c-8b5f-d212a6f6aab0.png)    
 **Format:** Select which file-format to produce the documentation in.  
 **Description:** Defaults to the text entered in Notes for the selected package.  
 **Producer:** Defaults to the value of the tag "SOSI_produsent".  
